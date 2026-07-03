@@ -1,4 +1,4 @@
-{% set version = "2.0.4" %}
+{% set version = "2.0.5" %}
 
 package:
   name: mwprop
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mwprop/mwprop-{{ version }}.tar.gz
-  sha256: c564f2f111ff0cd84935ba67302522b76dfb1167a30ca2955777f8400c7529e5
+  sha256: 691a752238da38055ab38344e5c0b29b8d1ecbe313980677e700bf64fab02d1c
 
 build:
   noarch: python
